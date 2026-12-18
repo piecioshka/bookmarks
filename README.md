@@ -16,6 +16,7 @@
 HTML
 
 * <https://validator.w3.org/>
+* <https://www.spokesx.com/tools/video-chapters-og-social-card-generator> - Walidator i generator znaczników Open Graph (og:video), kart X (twitter:card) oraz rozdziałów wideo (00:00), w całości w przeglądarce
 
 CSS
 
