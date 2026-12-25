@@ -103,7 +103,7 @@ Płatne
 * <https://teamtreehouse.com/>
 * <https://www.codeavengers.com/>
 * <https://www.codecademy.com/learn/introduction-to-javascript>
-* <https://www.pluralsight.com/paths/javascript>
+* <https://www.pluralsight.com/paths/javascript-2022>
 
 Kursy w stylu grania w grę
 
@@ -116,7 +116,7 @@ Kursy w stylu grania w grę
 * <https://developer.mozilla.org/en-US/docs/Learn>
 * <http://wtfhtmlcss.com/> - teoretycznie o CSS i HTML
 * <https://www.kirupa.com/> - teoretycznie o Front-end
-* <https://bonsaiden.github.io/JavaScript-Garden/pl/> - opisanie języka JavaScript
+* <https://web.archive.org/web/20171226211507/https://bonsaiden.github.io/JavaScript-Garden/pl/> - opisanie języka JavaScript
 * <https://johnresig.com/apps/learn/> - zaawansowany JavaScript
 * <https://kursownik.pl/kursy/html5_canvas/>
 
@@ -184,7 +184,7 @@ Różne
 * <https://bedekodzic.pl/>
 * <https://blog.comandeer.pl/>
 * <https://blog.piotrnalepa.pl/>
-* <https://blog.robertorlinski.pl/>
+* <https://www.robertorlinski.pl/>
 * <https://cezarywalenciuk.pl/>
 * <https://devinspe.blogspot.com/>
 * <https://kamilmysliwiec.com/>
@@ -210,7 +210,7 @@ Różne
 * <https://davidwalsh.name/>
 * <https://michalzalecki.com/>
 * <https://pawelgrzybek.com/>
-* <https://tech.evojam.com/>
+* <https://web.archive.org/web/20180412022735/https://tech.evojam.com/>
 * <https://wesbos.com/blog/>
 * <https://www.2ality.com/>
 
@@ -266,7 +266,7 @@ Różne
 * <http://microjs.com/>
 * <https://unpkg.com/>
 * <https://www.unheap.com/>
-* <https://www.javascripting.com/>
+* <https://web.archive.org/web/20180105095446/https://www.javascripting.com/>
 
 ## 👥 Rekrutacja
 
@@ -277,7 +277,6 @@ Różne
 
 Lista kolorów
 
-* <https://github.com/piecioshka/colors>
 * <http://colours.neilorangepeel.com/>
 * <https://www.behance.net/gallery/45420609/Colours-for-Designers>
 * <http://www.colorlisa.com/>
@@ -293,7 +292,7 @@ Lista kolorów
 
 Pickery
 
-* <https://color.adobe.com/pl/>
+* <https://color.adobe.com/>
 * <https://paletton.com/>
 * <https://htmlcolorcodes.com/>
 
@@ -307,7 +306,7 @@ Rysowanie
 * <http://thesquid.ink/mini-icons/>
 * <https://tympanus.net/codrops/2016/04/15/freebie-responsive-office-icons/>
 * <http://p.yusukekamiyamane.com/>
-* <http://famfamfam.com/>
+* <https://web.archive.org/web/20171226053819/http://famfamfam.com/>
 * <https://icons8.com/>
 
 ### 🍱 Programy graficzne
@@ -405,7 +404,7 @@ Tworzenie favicon
 
 * <https://freepsdfiles.net/>
 * <https://www.freepik.com/free-psd/>
-* <https://begha.deviantart.com/art/Motion-single-page-PSD-web-template-for-free-380143270>
+* <https://web.archive.org/web/20170714232404/https://begha.deviantart.com/art/Motion-single-page-PSD-web-template-for-free-380143270>
 
 ## ℹ️ Pomocne (szablony)
 
@@ -420,9 +419,9 @@ Tworzenie favicon
 
 ## 🎲 Gry
 
-* <https://mdn.github.io/canvas-raycaster/> - Quake
+* <https://github.com/mdn/canvas-raycaster> - Quake
 * <https://ondras.github.io/blockout/> - Tetris
-* <https://ondras.zarovi.cz/demos/rubik/> - Kostka Rubika
+* <https://web.archive.org/web/20180104163437/https://ondras.zarovi.cz/demos/rubik/> - Kostka Rubika
 
 ## 🔠 Fonty
 
@@ -488,7 +487,7 @@ Tworzenie favicon
 * <http://www.lutanho.net/svgvml3d/platonic.html>
 * <https://viliusle.github.io/miniPaint/> - Rysowanie (Paint)
 * <https://mrdoob.com/projects/harmony/> - Rysowanie
-* <https://galactic.ink/sketchpad/> - Rysowanie
+* <https://web.archive.org/web/20180919124718/https://galactic.ink/sketchpad/> - Rysowanie
 * <https://www.sketchtoy.com/> - Rysowanie
 * <https://sketch.io/sketchpad/?lang=pl> - Rysowanie
 * <https://alteredqualia.com/touchtoy/>
@@ -514,8 +513,8 @@ Tworzenie favicon
 * <https://github.com/piecioshka/Moj_Stary_to_Fanatyk_JS>
 * <https://webhook.site/>
 * <https://andreasbm.github.io/web-skills/>
-* <https://devfacts.io/>
+* <https://web.archive.org/web/20200616215940/https://devfacts.io/>
 * <https://httptoolkit.tech/will-it-cors/>
-* <https://htmldom.dev/>
+* <https://web.archive.org/web/20200329184156/https://htmldom.dev/>
 * <https://1loc.dev/>
 * <https://dev.kasiaizak.pl/>
